@@ -1,0 +1,17 @@
+{
+  "name": "kke_final_site-0d22a901-4766-4429-b96f-0cfdddd69ee2",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js"
+}
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  },
+  "description": ""
+}
